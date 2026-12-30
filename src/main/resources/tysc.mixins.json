@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "tysc.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": ["InGameHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
